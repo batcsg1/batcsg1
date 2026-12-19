@@ -35,9 +35,9 @@ if (batcsg1.coding()){
 }
 ```
 
-## About Me
+## About
 
-Kia Ora, I'm a recent <strong>[Otago Polytechnic](https://www.op.ac.nz)</strong> graduate who is passionate about all things DevOps, the cloud and just in general, how computers work. I am particularly interested in building home lab projects not only as a hobby, but also as a way to expand my IT expertise.
+Kia Ora, I'm a recent <strong>[Otago Polytechnic](https://www.op.ac.nz)</strong> graduate who is passionate about all things DevOps, the cloud and just in general, how computers work. I am particularly interested in building home lab projects and custom applications not only as a hobby, but also as a way to expand my expertise and love for IT.
 
 ## Experience
 
