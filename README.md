@@ -235,6 +235,7 @@ Kia Ora, I'm a recent <strong>[Otago Polytechnic](https://www.op.ac.nz)</strong>
 
 | Project | Role | Description | Tools |
 | -------- | ------- | ------- | ------- |
+| **Otago Polytechnic Beowulf Cluster** | Infrastructure Engineer | 🖥️🤖 A 15-node cluster of recycled desktops running a private, redundant AI service (Beowulf Intelligence) for students. Winner of the Unifone IT Innovation Award (First-Equal) | [![](https://skillicons.dev/icons?i=linux,git,prometheus,grafana)](https://skillicons.dev) |
 | <a href="https://solsys.batchelornz.com">**The Solar System**</a> | Solo Web Developer | 🌐🪐 My first live production website developed using Svelte | [![](https://skillicons.dev/icons?i=js,html,css,git,svelte,netlify)](https://skillicons.dev) |
 | <a href="https://dma-nz-frontend.batchelornz.com">**Disaster Management Aotearoa**</a> | Deployment/Infrastructure Engineer | 🌍🚨 A disaster management system website project | [![](https://skillicons.dev/icons?i=cs,js,html,css,git,svelte,docker,postgres,linux,nodejs,express)](https://skillicons.dev) |
 | <a href="https://github.com/batcsg1/PlantMate">**PlantMate**</a> | Solo Engineer | 🌱💦 Smart irrigation system and environmental monitor for plants | [![](https://skillicons.dev/icons?i=cpp,arduino)](https://skillicons.dev) |
