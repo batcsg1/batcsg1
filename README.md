@@ -3,6 +3,8 @@
 
 
 ## 🐧 _Linux is Love, Linux is Life_ 
+
+### Check out my [Resume](./cv-preview.png) 💼
   
 ### Connect with me on
 
