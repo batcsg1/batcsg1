@@ -50,15 +50,14 @@ Kia Ora, I'm a recent <strong>[Otago Polytechnic](https://www.op.ac.nz)</strong>
 
 ## Specializations
 
-- 🐧 Linux Systems  
-- ☁️ Cloud Computing  
-- 💻 Programming 
-- 🌐 Networking  
-- 🎨 Frontend Development
-- 🗄️ Database Management 
-- ⚙️ Backend Development   
-
-- ➕ Maths
+- 🐧 Linux Systems Administration
+- ⚙️ Infrastructure as Code & Automation (Terraform, Puppet, GitOps)
+- ☁️ Cloud & Virtualization (AWS, Azure, OpenStack, Proxmox)
+- 🌐 Enterprise Networking (Cisco, BGP, OSPF, VLANs)
+- 🐳 Containers & CI/CD (Docker, Kubernetes, GitHub Actions)
+- 📊 Monitoring & Observability (Prometheus, Grafana)
+- 🤖 Distributed AI & HPC Clusters (MPI, llama.cpp)
+- 💻 Full-Stack Development (Svelte, Node.js, Python, SQL)
 
 ## ⚙️ Tech Stack
 
