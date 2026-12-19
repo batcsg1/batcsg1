@@ -4,7 +4,7 @@
 
 ## 🐧 _Linux is Love, Linux is Life_ 
 
-### Check out my [Resume](./cv-preview.png) 💼
+### 📝 My [Resume](./cv-preview.png)
   
 ### Connect with me on
 
@@ -241,10 +241,6 @@ Kia Ora, I'm a recent <strong>[Otago Polytechnic](https://www.op.ac.nz)</strong>
 | <a href="https://github.com/batcsg1/PlantMate">**PlantMate**</a> | Solo Engineer | 🌱💦 Smart irrigation system and environmental monitor for plants | [![](https://skillicons.dev/icons?i=cpp,arduino)](https://skillicons.dev) |
 | <a href="https://celestidb.onrender.com/api-docs">**celestiDB**</a> | Solo Web Developer | 🪐 a RESTful API for exploring and finding stuff about the universe. | [![](https://skillicons.dev/icons?i=js,html,css,git,postgres,docker,express,nodejs)](https://skillicons.dev) |
 | <a href="https://github.com/batcsg1/Odyssey">**Odyssey**</a> | Solo Web Developer | A website where you can view and add to info all about the solar system and beyond. | [![](https://skillicons.dev/icons?i=svelte,js,html,css,git,postgres,docker,express,nodejs)](https://skillicons.dev) |
-
-## 📝 Resume
-
-**[Check out my resume](https://github.com/user-attachments/files/33995188/Curriculum.Vitae.-.Samuel.Batchelor.pdf)**
 
 ## GitHub Stats
 
