@@ -4,7 +4,7 @@
 
 ## 🐧 _Linux is Love, Linux is Life_ 
 
-### 📝 My [Resume](./cv-preview.png)
+### 📝 My [Resume](./cv-preview-v2.png)
   
 ### Connect with me on
 
