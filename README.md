@@ -4,7 +4,7 @@
 
 ## 🐧 _Linux is Love, Linux is Life_ 
 
-### 📝 My [Resume](./cv-preview-v2.png)
+### 📝 My [Resume](./Curriculum%20Vitae%20-%20Samuel%20Batchelor%20-%20Dec%202026%20-%20Revision%204.pdf)
   
 ### Connect with me on
 
