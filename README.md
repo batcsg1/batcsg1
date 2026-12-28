@@ -6,7 +6,8 @@
 
 ## 📝 My Resume
 
-📄 [View my CV (PDF)](Curriculum%20Vitae%20-%20Samuel%20Batchelor%20-%20Dec%202026%20-%20Revision%208.pdf)
+📄 [View my CV (PDF)](https://github.com/batcsg1/batcsg1/blob/main/Curriculum%20Vitae%20-%20Samuel%20Batchelor%20-%20Dec%202026%20-%20Revision%208.pdf)
+
 ### Connect with me on
 
 [![Facebook](https://github.com/CLorant/readme-social-icons/blob/main/large/filled/facebook.svg)](https://www.facebook.com/samuel.batchelor2005)
