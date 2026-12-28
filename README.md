@@ -4,8 +4,10 @@
 
 ## 🐧 _Linux is Love, Linux is Life_ 
 
-### 📝 My [Resume](./Curriculum%20Vitae%20-%20Samuel%20Batchelor%20-%20Dec%202026%20-%20Revision%208.pdf)
-  
+## 📝 My Resume
+
+📄 [View my CV](./Curriculum%20Vitae%20-%20Samuel%20Batchelor%20-%20Dec%202026%20-%20Revision%208.pdf)
+
 ### Connect with me on
 
 [![Facebook](https://github.com/CLorant/readme-social-icons/blob/main/large/filled/facebook.svg)](https://www.facebook.com/samuel.batchelor2005)
